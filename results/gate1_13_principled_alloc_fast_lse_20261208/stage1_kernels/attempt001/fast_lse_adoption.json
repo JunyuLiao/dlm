@@ -1,0 +1,438 @@
+{
+ "adopted": true,
+ "bench_sha256": "a56161bdfc39c3b361c68bee1ad4863ea59d8104353bf8fb0af7d6953d8c82bd",
+ "candidates": {
+  "0_3": {
+   "deg": 3,
+   "eligible": true,
+   "geomean": 1.1204724104378472,
+   "max_abs_error_random": 3.814697265625e-06,
+   "max_abs_error_real": 3.814697265625e-06,
+   "meets_speed": true,
+   "patterns_equal": true,
+   "ptx_all_configs": {
+    "configs": 28,
+    "ex2_approx_min": 64,
+    "fma_rn_f32_everywhere": true,
+    "lg2_approx_everywhere": true,
+    "max_registers": 204,
+    "nv_log2f_in_optional_path": 4,
+    "ptxas_ok": true,
+    "zero_spills": true
+   },
+   "ptx_ok": true,
+   "ptx_selected_configs": {
+    "dg_131072": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "dg|fast_0_3|rows=128,tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 144,
+     "spill_bytes": 0
+    },
+    "dg_45056": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "dg|fast_0_3|rows=128,tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 144,
+     "spill_bytes": 0
+    },
+    "llada_131072_b1": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "llada|fast_0_3|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_131072_b4": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "llada|fast_0_3|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_131072_b8": {
+     "ex2_approx": 192,
+     "fma_rn_f32": 200,
+     "key": "llada|fast_0_3|tpi=2,warps=4,stages=3",
+     "lg2_approx_ftz_f32": 8,
+     "local_memory": 0,
+     "nv_log2f_calls": 4,
+     "ptxas_ok": true,
+     "registers": 168,
+     "spill_bytes": 0
+    },
+    "llada_33856_b1": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "llada|fast_0_3|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_33856_b4": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "llada|fast_0_3|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_33856_b8": {
+     "ex2_approx": 96,
+     "fma_rn_f32": 100,
+     "key": "llada|fast_0_3|tpi=2,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 4,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 108,
+     "spill_bytes": 0
+    },
+    "llada_4160_b1": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 66,
+     "key": "llada|fast_0_3|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    }
+   },
+   "real_events": 485,
+   "speedup_vs_frozen_lse": {
+    "dg_131072": 1.1129935912710467,
+    "dg_45056": 1.0455739127419923,
+    "llada_131072_b1": 1.183340334578142,
+    "llada_131072_b4": 1.067244292276831,
+    "llada_131072_b8": 1.094285863909351,
+    "llada_33856_b1": 1.1665029075926758,
+    "llada_33856_b4": 1.1295283304754233,
+    "llada_33856_b8": 1.2806200883155376,
+    "llada_4160_b1": 1.0257831042853647
+   },
+   "split": 0,
+   "worst_fast_over_frozen": 0.9748649551960333
+  },
+  "2_2": {
+   "deg": 2,
+   "eligible": true,
+   "geomean": 1.0991150112471837,
+   "max_abs_error_random": 0.0010786056518554688,
+   "max_abs_error_real": 0.0012221336364746094,
+   "meets_speed": true,
+   "patterns_equal": true,
+   "ptx_all_configs": {
+    "configs": 28,
+    "ex2_approx_min": 48,
+    "fma_rn_f32_everywhere": true,
+    "lg2_approx_everywhere": true,
+    "max_registers": 255,
+    "nv_log2f_in_optional_path": 4,
+    "ptxas_ok": true,
+    "zero_spills": true
+   },
+   "ptx_ok": true,
+   "ptx_selected_configs": {
+    "dg_131072": {
+     "ex2_approx": 48,
+     "fma_rn_f32": 98,
+     "key": "dg|fast_2_2|rows=128,tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 144,
+     "spill_bytes": 0
+    },
+    "dg_45056": {
+     "ex2_approx": 48,
+     "fma_rn_f32": 98,
+     "key": "dg|fast_2_2|rows=32,tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 141,
+     "spill_bytes": 0
+    },
+    "llada_131072_b1": {
+     "ex2_approx": 48,
+     "fma_rn_f32": 98,
+     "key": "llada|fast_2_2|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_131072_b4": {
+     "ex2_approx": 128,
+     "fma_rn_f32": 328,
+     "key": "llada|fast_2_2|tpi=2,warps=4,stages=3",
+     "lg2_approx_ftz_f32": 8,
+     "local_memory": 0,
+     "nv_log2f_calls": 4,
+     "ptxas_ok": true,
+     "registers": 168,
+     "spill_bytes": 0
+    },
+    "llada_131072_b8": {
+     "ex2_approx": 128,
+     "fma_rn_f32": 328,
+     "key": "llada|fast_2_2|tpi=2,warps=4,stages=3",
+     "lg2_approx_ftz_f32": 8,
+     "local_memory": 0,
+     "nv_log2f_calls": 4,
+     "ptxas_ok": true,
+     "registers": 168,
+     "spill_bytes": 0
+    },
+    "llada_33856_b1": {
+     "ex2_approx": 64,
+     "fma_rn_f32": 164,
+     "key": "llada|fast_2_2|tpi=2,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 4,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 108,
+     "spill_bytes": 0
+    },
+    "llada_33856_b4": {
+     "ex2_approx": 48,
+     "fma_rn_f32": 98,
+     "key": "llada|fast_2_2|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    },
+    "llada_33856_b8": {
+     "ex2_approx": 128,
+     "fma_rn_f32": 328,
+     "key": "llada|fast_2_2|tpi=2,warps=4,stages=3",
+     "lg2_approx_ftz_f32": 8,
+     "local_memory": 0,
+     "nv_log2f_calls": 4,
+     "ptxas_ok": true,
+     "registers": 168,
+     "spill_bytes": 0
+    },
+    "llada_4160_b1": {
+     "ex2_approx": 48,
+     "fma_rn_f32": 98,
+     "key": "llada|fast_2_2|tpi=1,warps=8,stages=3",
+     "lg2_approx_ftz_f32": 2,
+     "local_memory": 0,
+     "nv_log2f_calls": 2,
+     "ptxas_ok": true,
+     "registers": 106,
+     "spill_bytes": 0
+    }
+   },
+   "real_events": 485,
+   "speedup_vs_frozen_lse": {
+    "dg_131072": 1.128945723069444,
+    "dg_45056": 1.0526746177316166,
+    "llada_131072_b1": 1.1003277413941421,
+    "llada_131072_b4": 1.0625463305432548,
+    "llada_131072_b8": 1.0678853994651507,
+    "llada_33856_b1": 1.159101985048841,
+    "llada_33856_b4": 1.0742400867458872,
+    "llada_33856_b8": 1.2286247673800181,
+    "llada_4160_b1": 1.0312980174077562
+   },
+   "split": 2,
+   "worst_fast_over_frozen": 0.9696518204442727
+  }
+ },
+ "dg_default": {
+  "rows": 128,
+  "stages": 3,
+  "tpi": 1,
+  "tpp": 256,
+  "warps": 8
+ },
+ "dg_table": [
+  {
+   "max_work": 1200,
+   "rows": 128,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 64,
+   "warps": 8
+  }
+ ],
+ "geomean_speedup": 1.1204724104378472,
+ "kernel_sha256": "146f175093389c1414be5d37347a3ed98a8ebd98521fac789813fea28a52593c",
+ "llada_default": {
+  "stages": 3,
+  "tpi": 2,
+  "tpp": 64,
+  "warps": 4
+ },
+ "llada_table": [
+  {
+   "max_kv": 4,
+   "max_tiles": 185,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 4,
+   "warps": 8
+  },
+  {
+   "max_kv": 4,
+   "max_tiles": 1041,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 8,
+   "warps": 8
+  },
+  {
+   "max_kv": 4,
+   "max_tiles": 1073741824,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 32,
+   "warps": 8
+  },
+  {
+   "max_kv": 16,
+   "max_tiles": 185,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 32,
+   "warps": 8
+  },
+  {
+   "max_kv": 16,
+   "max_tiles": 1041,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 32,
+   "warps": 8
+  },
+  {
+   "max_kv": 16,
+   "max_tiles": 1073741824,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 128,
+   "warps": 8
+  },
+  {
+   "max_kv": 32,
+   "max_tiles": 185,
+   "stages": 3,
+   "tpi": 2,
+   "tpp": 64,
+   "warps": 8
+  },
+  {
+   "max_kv": 32,
+   "max_tiles": 1041,
+   "stages": 3,
+   "tpi": 2,
+   "tpp": 64,
+   "warps": 8
+  }
+ ],
+ "numerics": {
+  "deg": 3,
+  "split": 0
+ },
+ "per_state_best_cfg": {
+  "dg_131072": {
+   "rows": 128,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 256,
+   "warps": 8
+  },
+  "dg_45056": {
+   "rows": 128,
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 64,
+   "warps": 8
+  },
+  "llada_131072_b1": {
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 32,
+   "warps": 8
+  },
+  "llada_131072_b4": {
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 128,
+   "warps": 8
+  },
+  "llada_131072_b8": {
+   "stages": 3,
+   "tpi": 2,
+   "tpp": 64,
+   "warps": 4
+  },
+  "llada_33856_b1": {
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 8,
+   "warps": 8
+  },
+  "llada_33856_b4": {
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 32,
+   "warps": 8
+  },
+  "llada_33856_b8": {
+   "stages": 3,
+   "tpi": 2,
+   "tpp": 64,
+   "warps": 8
+  },
+  "llada_4160_b1": {
+   "stages": 3,
+   "tpi": 1,
+   "tpp": 4,
+   "warps": 8
+  }
+ },
+ "ptx_audit_sha256": "8a0baf8cb53fd83f00f20469203ef41b12746a7c4413c5ab3d3aae4091674113",
+ "real_error_sha256": "b2650d25e3f7b8f64ca5a2f503c606bc3e9f4e37b9193d70579bf4bdb788ddb0",
+ "rule": {
+  "description": "Pre-registered (D-045 Stage 1A). A numerics variant is eligible if its max abs error vs the frozen e4fdf1e8 lse is < 0.005 nat on every random state (fast_lse_bench.json) AND on every real Stage 0 snapshot event of both models (fast_lse_real_error.json), the infinity pattern and the mandatory tiles are identical, and its audited PTX contains lg2.approx.ftz.f32 with zero ptxas spill bytes (and fma.rn.f32 when it evaluates any polynomial). Per state the variant uses its fastest phase-B launch config (phase-A frozen config if not swept); speedup = frozen-lse time / fast time from the final paired interleaved rounds. Adopt the eligible variant with the highest geometric-mean speedup over all benched states if that geomean is >= 1.08 and no state is slower than 1.02x the frozen lse (fast / frozen <= 1.02); otherwise keep the frozen e4fdf1e8 lse untouched. The PTX condition is checked on the selected per-state launch configs (every audited config is reported).",
+  "error_limit_nat": 0.005,
+  "geomean_min": 1.08,
+  "worst_ratio_max": 1.02
+ },
+ "variant": "0_3"
+}

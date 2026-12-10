@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "humaneval": true,
+    "logit_parity": true,
+    "native_nc": true,
+    "ruler32k": true
+  },
+  "decision": "sdar_qualified_primary_locked",
+  "fallback_triggered": false,
+  "frozen_kernels": {
+    "experiments/gate1_11_kernels.py": "e4fdf1e8e2c10324f4066791a68ccf9e01fb495ac0ff12f1ff768e30b5f2e668",
+    "experiments/gate1_13_kernels.py": "146f175093389c1414be5d37347a3ed98a8ebd98521fac789813fea28a52593c"
+  },
+  "model": "JetLM/SDAR-8B-Chat-b32",
+  "panels": {
+    "humaneval": {
+      "allkept_fa4": {
+        "C": 657,
+        "N": 5467,
+        "N_over_C": 8.321156773211568,
+        "T_mean": 97.9329268292683,
+        "accuracy": 71.95121951219512,
+        "at_cap_rate": 0.0,
+        "early_eos": 2,
+        "finished_rate": 1.0
+      },
+      "identical_outputs": 134,
+      "native_dense": {
+        "C": 664,
+        "N": 5517,
+        "N_over_C": 8.308734939759036,
+        "T_mean": 99.4390243902439,
+        "accuracy": 73.78048780487805,
+        "at_cap_rate": 0.0,
+        "early_eos": 2,
+        "finished_rate": 1.0
+      },
+      "parity": {
+        "argmax_agreement_min": 0.8000000715255737,
+        "cosine_min": 0.9998568296432495,
+        "requests": 8
+      },
+      "requests": 164
+    },
+    "ruler32k": {
+      "allkept_fa4": {
+        "C": 51,
+        "N": 550,
+        "N_over_C": 10.784313725490197,
+        "T_mean": 31.307692307692307,
+        "accuracy": 60.96153846153846,
+        "at_cap_rate": 0.038461538461538464,
+        "early_eos": 15,
+        "finished_rate": 0.9615384615384616
+      },
+      "identical_outputs": 22,
+      "native_dense": {
+        "C": 48,
+        "N": 523,
+        "N_over_C": 10.895833333333334,
+        "T_mean": 28.23076923076923,
+        "accuracy": 60.96153846153846,
+        "at_cap_rate": 0.0,
+        "early_eos": 15,
+        "finished_rate": 1.0
+      },
+      "parity": {
+        "argmax_agreement_min": 0.9000000357627869,
+        "cosine_min": 0.9996663331985474,
+        "requests": 4
+      },
+      "requests": 26
+    }
+  },
+  "qualified": true,
+  "rule": {
+    "dense_arm": "native_dense",
+    "description": "Pre-registered Gate 1.14 Stage 2 rule (handoff): SDAR-8B-Chat-b32 passes and locks as the third model iff dense RULER 32K (n=26) >= 60.0 %, dense HumanEval (n=164) pass@1 >= 65.0 %, and native adaptive N/C >= 5.0 on HumanEval or >= 4.0 on RULER 32K; otherwise fall back to Dream-org/DreamReasoner-8B. If N/C fails at the official 0.9 threshold, 0.95 is checked as a labelled audit before fallback.",
+    "humaneval_min": 65.0,
+    "logit_cosine_min": 0.999,
+    "nc_humaneval_min": 5.0,
+    "nc_ruler32k_min": 4.0,
+    "ruler32k_min": 60.0,
+    "threshold": 0.9
+  },
+  "threshold_095_audit_needed": false
+}

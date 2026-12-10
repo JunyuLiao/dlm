@@ -1,0 +1,17 @@
+{
+  "detection": "021 engine smoke: the post-load assertion 'RoPE inv_freq drifted after loading' fired; the 022 diagnostic showed the loaded buffer is all zeros (64 values), i.e. RoPE disabled in every forward including the official HF one. Fixed before any Stage 2 run; the failed smoke logs are kept in queue/logs.",
+  "failed_logs": {
+    "020_s2_engine_smoke.failed_pad_token_id.log": "d409dc9e3c01f7b50c80405e36987a55e7e0ef01d943d4d52cb6924e264c54d4",
+    "021_s2_engine_smoke_retry.failed_rope_zero_buffer.log": "6a32c9d92920ce6dfc54f5d5059c9e46d0f826de53b267b8ce0d5d7a412259c7"
+  },
+  "fixes": {
+    "loading_report": "output_loading_info asserted empty (no missing / unexpected / mismatched keys); no meta tensors",
+    "pad_token_id": "config.pad_token_id = None when absent (Transformers >= 5 dropped the PretrainedConfig default)",
+    "rope_buffer": "Transformers 5.12 materializes the publisher's non-persistent RotaryEmbedding.inv_freq buffer as zeros (RoPE silently disabled in the HF forward too); restored to the 4.x CPU-computed formula and moved to the device, original_inv_freq likewise; asserted after loading",
+    "rope_default": "ROPE_INIT_FUNCTIONS['default'] = Transformers 4.x _compute_default_rope_parameters (removed in 5.x)"
+  },
+  "runtime_sha256": "32550e8441bb2309448c20b05345dfba5342fe645d4534aaa5a1c6f408596c1a",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.12.1",
+  "verification": "restore_rope asserts the device buffer equals the CPU 4.x formula (inv_freq[0] == 1.0); the 023 smoke then gave native_dense vs allkept_fa4 first-canvas logit cosine 0.99997 (HumanEval) and 0.99928 (RULER 32K) with identical tokens"
+}

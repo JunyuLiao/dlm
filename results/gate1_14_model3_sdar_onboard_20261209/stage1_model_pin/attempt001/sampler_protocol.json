@@ -1,0 +1,39 @@
+{
+  "accounting": {
+    "C": "canvases decoded",
+    "N": "denoising forwards (calls)",
+    "N_over_C": "N / C",
+    "T": "generated tokens up to and incl. the first stop id"
+  },
+  "block_length": 32,
+  "caps": {
+    "humaneval": 1024,
+    "ruler32k": 128,
+    "ruler4k": "per-row cohort caps (30-128)"
+  },
+  "chat_template": "official chat_template.jinja, add_generation_prompt=True, default thinking setting (no forced think block)",
+  "commit_forward": "one store_kv forward per finished canvas (publisher); not a denoising call",
+  "confidence_threshold": 0.9,
+  "decoding": "greedy: x0 = argmax(logits); confidence = full-vocabulary FP32 softmax probability of x0",
+  "denoising_steps": 32,
+  "fallback_model": "Dream-org/DreamReasoner-8B (only if Stage 2 qualification fails)",
+  "locked_before_stage2": true,
+  "mask_token_id": 151669,
+  "model": "JetLM/SDAR-8B-Chat-b32",
+  "num_transfer_tokens_per_step": 1,
+  "prefill": "floor(P / 32) * 32 prompt tokens with the publisher's block-causal mask; the remainder of the prompt is the first canvas's unmasked prefix",
+  "progress_guarantee": "if no masked position exceeds the threshold, the single most confident masked position is committed (num_transfer_tokens = 1), so every call commits >= 1 token and a canvas takes at most 32 calls (never hangs)",
+  "remasking_strategy": "low_confidence_dynamic",
+  "sampler": "publisher block_diffusion_generate (SDAR generate.py), greedy",
+  "seed": 42,
+  "seeded": true,
+  "stopping": {
+    "rule": "stop after the canvas whose committed tokens contain a stop id (publisher rule)",
+    "stop_token_ids": [
+      151645,
+      151643
+    ]
+  },
+  "temperature": "greedy (README: greedy decoding); publisher top_k/top_p filters off",
+  "threshold_audit_rule": "official 0.9 is reported first; 0.95 is run only as an explicit labelled audit if N/C < 4.0 on RULER 32K and < 5.0 on HumanEval at 0.9"
+}

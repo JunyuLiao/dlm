@@ -1,0 +1,449 @@
+{
+  "adoption_sha256": "60c0f232a59930821f6f13be419ff6bf39ff8cecc68168365616fface512a489",
+  "device": "NVIDIA H100 80GB HBM3",
+  "frozen_kernels": {
+    "experiments/gate1_11_kernels.py": "e4fdf1e8e2c10324f4066791a68ccf9e01fb495ac0ff12f1ff768e30b5f2e668",
+    "experiments/gate1_13_kernels.py": "146f175093389c1414be5d37347a3ed98a8ebd98521fac789813fea28a52593c"
+  },
+  "gate_final": {
+    "capture": 50,
+    "cute": 0,
+    "triton": 27
+  },
+  "geometry": "SDAR-8B: 32 query / 8 KV heads per request, 32 rows, D 128; batch flattened into heads",
+  "min_fast_lse_speedup_32k_128k": 1.7880470866642137,
+  "pass_requirement": true,
+  "requirement_fast_over_exact_min": 1.65,
+  "seconds": 8.073066473007202,
+  "source_sha256": {
+    "experiments/gate1_11_kernels.py": "e4fdf1e8e2c10324f4066791a68ccf9e01fb495ac0ff12f1ff768e30b5f2e668",
+    "experiments/gate1_13_kernels.py": "146f175093389c1414be5d37347a3ed98a8ebd98521fac789813fea28a52593c",
+    "experiments/gate1_13_stage1_bench.py": "5c169c7bef5a026afdb0ff03ae253877c7beef97d646c88758cd6bd86d6d6207",
+    "experiments/gate1_14_kernel_bench.py": "1696ba422b668f70287cfb0a17d99936d245ef7938a8383a622e876f423978c4",
+    "experiments/gate1_8_kernels.py": "9b4c021fa2b19d8cefb693c5bd72429523a1d3c5b325bfee355b062a8a9aa808"
+  },
+  "states": {
+    "sdar_131072_b1": {
+      "batch": 1,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 128,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 1.844519826462012,
+      "fast_lse_speedup_vs_frozen_lse": 0.816952363680935,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 8,
+      "length": 131072,
+      "median_us": {
+        "exact_bf16": 181.99360370635986,
+        "fast_lse": 98.66719841957092,
+        "frozen_lse": 80.60640096664429,
+        "select_geo_90": 258.785605430603,
+        "select_geo_95": 182.3423981666565
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 204,
+          "cap": 408,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 2048,
+      "units": 32
+    },
+    "sdar_131072_b4": {
+      "batch": 4,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 4
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.6256857878293984,
+      "fast_lse_speedup_vs_frozen_lse": 1.0798719240554482,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 32,
+      "length": 131072,
+      "median_us": {
+        "exact_bf16": 687.559986114502,
+        "fast_lse": 261.85920238494873,
+        "frozen_lse": 282.77440071105957,
+        "select_geo_90": 335.30399799346924,
+        "select_geo_95": 240.22080898284912
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 204,
+          "cap": 408,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 2048,
+      "units": 128
+    },
+    "sdar_131072_b8": {
+      "batch": 8,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 4
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.6293382900898243,
+      "fast_lse_speedup_vs_frozen_lse": 1.077391382723179,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 64,
+      "length": 131072,
+      "median_us": {
+        "exact_bf16": 1379.9103736877441,
+        "fast_lse": 524.8127937316895,
+        "frozen_lse": 565.4287815093994,
+        "select_geo_90": 468.28317642211914,
+        "select_geo_95": 353.12159061431885
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 204,
+          "cap": 408,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 2048,
+      "units": 256
+    },
+    "sdar_32768_b1": {
+      "batch": 1,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 4,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 32,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 1.7880470866642137,
+      "fast_lse_speedup_vs_frozen_lse": 1.163355750576981,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 8,
+      "length": 32768,
+      "median_us": {
+        "exact_bf16": 50.98080039024353,
+        "fast_lse": 28.512001037597656,
+        "frozen_lse": 33.16960036754608,
+        "select_geo_90": 31.619200110435486,
+        "select_geo_95": 48.1471985578537
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "triton_single_launch"
+        },
+        "select_geo_95": {
+          "budget": 25,
+          "cap": 50,
+          "commit_path": "triton_single_launch"
+        }
+      },
+      "tiles": 512,
+      "units": 32
+    },
+    "sdar_32768_b4": {
+      "batch": 4,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.4188114560091107,
+      "fast_lse_speedup_vs_frozen_lse": 1.054380419409956,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 32,
+      "length": 32768,
+      "median_us": {
+        "exact_bf16": 182.4015974998474,
+        "fast_lse": 75.409597158432,
+        "frozen_lse": 79.51040267944336,
+        "select_geo_90": 38.332799077034,
+        "select_geo_95": 54.737597703933716
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 25,
+          "cap": 50,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 512,
+      "units": 128
+    },
+    "sdar_32768_b8": {
+      "batch": 8,
+      "exact_launch": {
+        "fast": true,
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 8
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 4
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.487370831976778,
+      "fast_lse_speedup_vs_frozen_lse": 1.0439556518384863,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 64,
+      "length": 32768,
+      "median_us": {
+        "exact_bf16": 354.8304080963135,
+        "fast_lse": 142.6527976989746,
+        "frozen_lse": 148.92319440841675,
+        "select_geo_90": 49.71520006656647,
+        "select_geo_95": 65.47359824180603
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 25,
+          "cap": 50,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 512,
+      "units": 256
+    },
+    "sdar_4160_b1": {
+      "batch": 1,
+      "exact_launch": {
+        "fast": true,
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 1,
+        "warps": 8
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 32,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 0.4126070941654649,
+      "fast_lse_speedup_vs_frozen_lse": 0.5875102640620247,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 8,
+      "length": 4160,
+      "median_us": {
+        "exact_bf16": 11.247999966144562,
+        "fast_lse": 27.260801196098328,
+        "frozen_lse": 16.016000509262085,
+        "select_geo_90": 17.558400332927704,
+        "select_geo_95": 15.593600273132324
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 6,
+          "cap": 12,
+          "commit_path": "triton_single_launch"
+        },
+        "select_geo_95": {
+          "budget": 3,
+          "cap": 6,
+          "commit_path": "triton_single_launch"
+        }
+      },
+      "tiles": 65,
+      "units": 32
+    },
+    "sdar_65536_b1": {
+      "batch": 1,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 4,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 32,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.3646996844667254,
+      "fast_lse_speedup_vs_frozen_lse": 1.2030084077715457,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 8,
+      "length": 65536,
+      "median_us": {
+        "exact_bf16": 98.34880232810974,
+        "fast_lse": 41.59039855003357,
+        "frozen_lse": 50.03359913825989,
+        "select_geo_90": 151.4575958251953,
+        "select_geo_95": 41.61120057106018
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "triton_single_launch"
+        }
+      },
+      "tiles": 1024,
+      "units": 32
+    },
+    "sdar_65536_b4": {
+      "batch": 4,
+      "exact_launch": {
+        "fast": true,
+        "stages": 3,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 8
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 8
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.4721692104742585,
+      "fast_lse_speedup_vs_frozen_lse": 1.0437734739801534,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 32,
+      "length": 65536,
+      "median_us": {
+        "exact_bf16": 350.6959915161133,
+        "fast_lse": 141.85760021209717,
+        "frozen_lse": 148.0672001838684,
+        "select_geo_90": 180.5791974067688,
+        "select_geo_95": 53.89760136604309
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 1024,
+      "units": 128
+    },
+    "sdar_65536_b8": {
+      "batch": 8,
+      "exact_launch": {
+        "fast": true,
+        "stages": 2,
+        "tpi": 1,
+        "tpp": 16,
+        "warps": 4
+      },
+      "fast_launch": {
+        "stages": 3,
+        "tpi": 2,
+        "tpp": 64,
+        "warps": 4
+      },
+      "fast_lse_speedup_vs_exact_bf16": 2.5837739036199023,
+      "fast_lse_speedup_vs_frozen_lse": 1.0616321041766756,
+      "fast_vs_frozen_max_abs_nat": 3.814697265625e-06,
+      "kv_heads": 64,
+      "length": 65536,
+      "median_us": {
+        "exact_bf16": 702.0175933837891,
+        "fast_lse": 271.7024087905884,
+        "frozen_lse": 288.44799995422363,
+        "select_geo_90": 209.73598957061768,
+        "select_geo_95": 87.6911997795105
+      },
+      "selectors": {
+        "select_geo_90": {
+          "budget": 102,
+          "cap": 204,
+          "commit_path": "torch"
+        },
+        "select_geo_95": {
+          "budget": 51,
+          "cap": 102,
+          "commit_path": "torch"
+        }
+      },
+      "tiles": 1024,
+      "units": 256
+    }
+  },
+  "timing": "gate1_13_stage1_bench.paired: one CUDA graph of 20 calls per op, 31 shuffled rounds, median",
+  "torch": "2.13.0+cu130"
+}

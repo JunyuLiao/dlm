@@ -1,0 +1,66 @@
+{
+  "argmax_min": 1.0,
+  "cosine_min": 0.9998493194580078,
+  "engine_eager": "Gate 1.14 runtime engine: 1024-token block-causal prefill + last block as a dense FA4 denoising call (the Stage 2-3 path)",
+  "engine_graph": "this file's 36-layer CUDA-graphed step (SplitDenseFused, splits 1) over the prefill K/V",
+  "hf": "AutoModelForCausalLM (trust_remote_code, attn_implementation='sdpa', bf16), publisher block-causal 4D mask over all 1056 tokens (SDPA prefill branch)",
+  "inputs": {
+    "random": {
+      "engine_eager_vs_hf": {
+        "argmax_agreement": 1.0,
+        "cosine": 0.9999573230743408,
+        "max_abs": 0.3515625,
+        "mean_abs": 0.03328023478388786,
+        "ref_abs_max": 19.25,
+        "row_cosine_min": 0.9999475479125977
+      },
+      "engine_graph_step_vs_hf": {
+        "argmax_agreement": 1.0,
+        "cosine": 0.9999573230743408,
+        "max_abs": 0.3515625,
+        "mean_abs": 0.03328023478388786,
+        "ref_abs_max": 19.25,
+        "row_cosine_min": 0.9999475479125977
+      },
+      "graph_vs_eager": {
+        "argmax_agreement": 1.0,
+        "cosine": 1.0,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "ref_abs_max": 19.25,
+        "row_cosine_min": 0.9999998807907104
+      }
+    },
+    "real": {
+      "engine_eager_vs_hf": {
+        "argmax_agreement": 1.0,
+        "cosine": 0.9998493194580078,
+        "max_abs": 1.75,
+        "mean_abs": 0.039044179022312164,
+        "ref_abs_max": 39.5,
+        "row_cosine_min": 0.998537540435791
+      },
+      "engine_graph_step_vs_hf": {
+        "argmax_agreement": 1.0,
+        "cosine": 0.9998493194580078,
+        "max_abs": 1.75,
+        "mean_abs": 0.039044179022312164,
+        "ref_abs_max": 39.5,
+        "row_cosine_min": 0.998537540435791
+      },
+      "graph_vs_eager": {
+        "argmax_agreement": 1.0,
+        "cosine": 1.0,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "ref_abs_max": 39.5,
+        "row_cosine_min": 0.9999998807907104
+      }
+    }
+  },
+  "length": 1056,
+  "pass": true,
+  "random_input": "random token ids in [1000, 150000), seed 1729",
+  "real_input": "exposed-dev HumanEval chat-rendered prompts 0..7 concatenated, truncated to 1056 tokens (no text / ids recorded)",
+  "row_cosine_min": 0.998537540435791
+}

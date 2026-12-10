@@ -1,0 +1,202 @@
+{
+  "criteria": {
+    "accuracy_thresholds": {
+      "cells": {
+        "dg/graphwalks45k/256": {
+          "accuracy": 19.71606547877734,
+          "n_over_c": 14.74126984126984,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": null,
+          "skip": 0.7158117438502656,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": null
+        },
+        "dg/graphwalks45k/64": {
+          "accuracy": 44.03160667251975,
+          "n_over_c": 9.76443057722309,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": null,
+          "skip": 0.9222065077662267,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": null
+        },
+        "dg/humaneval/50": {
+          "accuracy": 95.73170731707317,
+          "n_over_c": 8.195897435897436,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": true,
+          "skip": 0.46721223031796777,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": 94.5
+        },
+        "llada/humaneval/50": {
+          "accuracy": 81.09756097560975,
+          "n_over_c": 3.514851485148515,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": true,
+          "skip": 0.46068468679532604,
+          "skip_band": [
+            0.44,
+            0.53
+          ],
+          "skip_passed": true,
+          "threshold": 80.0
+        },
+        "llada/ruler32k/95": {
+          "accuracy": 89.48717948717947,
+          "n_over_c": 4.02,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": true,
+          "skip": 0.94887993140627,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": 89.0
+        },
+        "llada/ruler32k/97": {
+          "accuracy": 89.1025641025641,
+          "n_over_c": 3.9607843137254903,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": null,
+          "skip": 0.9687885976434607,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": null
+        },
+        "llada/ruler4k/95": {
+          "accuracy": 77.83333333333334,
+          "n_over_c": 3.9082278481012658,
+          "nc_passed": true,
+          "nc_ref": "allkept_fa4",
+          "passed": false,
+          "skip": 0.9500223537859185,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": 80.0
+        },
+        "llada/ruler4k/97": {
+          "accuracy": 73.52564102564102,
+          "n_over_c": 4.939102564102564,
+          "nc_passed": null,
+          "nc_ref": null,
+          "passed": true,
+          "skip": 0.966483606111685,
+          "skip_band": null,
+          "skip_passed": null,
+          "threshold": 72.0
+        }
+      },
+      "passed": false
+    },
+    "beat_sub_em_blat_ci_gt0_on_2_powered_cells": {
+      "comparisons": {
+        "dg/graphwalks45k/64": {
+          "arm": "subem_blat96_screen",
+          "ci_hi": 47.95863818164081,
+          "ci_lo": -13.725490196078425,
+          "diff": 17.364940005853082,
+          "n": 15,
+          "nc_ratio": 0.7160355290694531,
+          "p_le_0": 0.1307,
+          "powered": false,
+          "strata": 1
+        },
+        "llada/humaneval/50": {
+          "arm": "subem_b_screen",
+          "ci_hi": 20.731707317073166,
+          "ci_lo": 6.097560975609753,
+          "diff": 13.414634146341456,
+          "n": 164,
+          "nc_ratio": 0.879197366529522,
+          "p_le_0": 0.0001,
+          "powered": true,
+          "strata": 1
+        },
+        "llada/ruler32k/95": {
+          "arm": "subem_blat65_screen",
+          "ci_hi": 0.0,
+          "ci_lo": -1.5384615384615385,
+          "diff": -0.7692307692307736,
+          "n": 26,
+          "nc_ratio": 0.9716587677725117,
+          "p_le_0": 1.0,
+          "powered": false,
+          "strata": 13
+        },
+        "llada/ruler4k/95": {
+          "arm": "subem_blat6_screen",
+          "ci_hi": -1.5769230769230769,
+          "ci_lo": -7.641346153846154,
+          "diff": -4.551282051282058,
+          "n": 130,
+          "nc_ratio": 1.1293602806272574,
+          "p_le_0": 0.9994,
+          "powered": true,
+          "strata": 13
+        },
+        "llada/ruler4k/97": {
+          "arm": "subem_blat3_screen",
+          "ci_hi": -0.1025641025641022,
+          "ci_lo": -7.6798076923076914,
+          "diff": -3.8333333333333286,
+          "n": 130,
+          "nc_ratio": 1.3336418337483074,
+          "p_le_0": 0.9783,
+          "powered": true,
+          "strata": 13
+        }
+      },
+      "passed": false,
+      "powered_wins": [
+        "llada/humaneval/50"
+      ]
+    },
+    "dg_45k_128k_le_0.40": {
+      "passed": false,
+      "values": {
+        "dg_128k_stress_b1": 0.3572932021162762,
+        "dg_gw45k_64_b1": 0.5226915207301261
+      }
+    },
+    "ge_30pct_faster_than_em2b_32k_128k": {
+      "passed": false,
+      "speedup": {
+        "llada_128k_stress_b1": -0.17325804896685248,
+        "llada_128k_stress_b4": 0.046760646319911725,
+        "llada_128k_stress_b8": 0.13799852953936154,
+        "llada_ruler32k_95_b1": -0.2227208368785314,
+        "llada_ruler32k_95_b4": 0.0032877895708525173,
+        "llada_ruler32k_95_b8": 0.06738849717664186
+      }
+    },
+    "llada_32k_128k_b1_le_0.50": {
+      "passed": false,
+      "strict_0_45": false,
+      "values": {
+        "llada_128k_stress_b1": 1.0447585257461567,
+        "llada_ruler32k_95_b1": 0.8971361238268609
+      }
+    },
+    "llada_b4_b8_le_0.40": {
+      "passed": false,
+      "strict_0_35": false,
+      "values": {
+        "llada_128k_stress_b4": 0.7461191928017706,
+        "llada_128k_stress_b8": 0.6847707924575507,
+        "llada_ruler32k_95_b4": 0.7451513725388016,
+        "llada_ruler32k_95_b8": 0.6736974751667013
+      }
+    }
+  },
+  "plan": "results/gate1_9_sublinear_rmass_20261206/stage3_full_verify/attempt001/report_plan.json",
+  "plan_sha256": "de6d26e19a120c85b8d575d730cd16fbaf11c9d8e4eb00caa4fbd36742896c3e",
+  "verdict": "NO-GO"
+}

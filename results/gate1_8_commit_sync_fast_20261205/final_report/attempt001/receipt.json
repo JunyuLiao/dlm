@@ -1,0 +1,100 @@
+{
+  "artifact_count": 9,
+  "artifacts": {
+    "batched_serving_probe.csv": {
+      "bytes": 17102,
+      "private": false,
+      "sha256": "f9630228c96ddb43e6a3729f325b6d04c9a7122fd6baa129959a6c20d9647a18"
+    },
+    "exploration_log.md": {
+      "bytes": 23696,
+      "private": false,
+      "sha256": "abecc18ca06ea86f75ef3fd164f94e29e739f5e707b38a08eddb2179da762fca"
+    },
+    "go_no_go.json": {
+      "bytes": 12211,
+      "private": false,
+      "sha256": "48fafd903c8436c6cb1d3273829fb0b9cfdcddc5b865b269ec90527a2f843d35"
+    },
+    "gpu_release_verification.json": {
+      "bytes": 789,
+      "private": false,
+      "sha256": "63b3698ebca144050e1399ec772344737366ca5f6458fb154bec1d21b9ba8f4b"
+    },
+    "paired_comparisons.json": {
+      "bytes": 55279,
+      "private": false,
+      "sha256": "3333952cc0376cf95857bcbc4bb993417b34ecbba54be0a035fab7b5632d8b0b"
+    },
+    "real_mask_latency_pareto.csv": {
+      "bytes": 23011,
+      "private": false,
+      "sha256": "b48aa3b1b7a88220ee800404becc8622975df9d7113735e552cc2c94762419e3"
+    },
+    "stage1_latency_grid.csv": {
+      "bytes": 50001,
+      "private": false,
+      "sha256": "c04f97c38be4d5e2f8e856e3704e1206c5f1ccbd2094f1c9a1232dac97ab0106"
+    },
+    "stage3_matrix.csv": {
+      "bytes": 6166,
+      "private": false,
+      "sha256": "c03e3b8dd4e142aadf87ed2848bbbe031c6c1330c858fe72600209072f443104"
+    },
+    "summary.md": {
+      "bytes": 12893,
+      "private": false,
+      "sha256": "35c9c3dd6fa2968d0258fcafe1f94d1aec11337c9cd6ffa54dc7f15a32859b00"
+    }
+  },
+  "gate": {
+    "criteria": {
+      "accuracy": false,
+      "em_2b": false,
+      "em_b_lat": false,
+      "latency_batched": false,
+      "latency_dg": true,
+      "latency_llada_b1": false,
+      "n_over_c": false
+    },
+    "disc_config_sha256": "ac2a4f0ad1b328cd6d259983e13ee29c19af55509163d23010ab50ab297095ff",
+    "frozen_winner_spec_sha256": "7e0e3db16aa4bc920f335b1320678b1c6efa4464c422fb347191d465b9748349",
+    "gate2_reserves": "sealed (not opened)",
+    "global_supervisor": "not touched",
+    "gpu_hours": 3.7572701405555557,
+    "gpu_release_status": "verified",
+    "report_plan_sha256": "a8c0e9db062f32fafa3e57dd555526a0116f2385835ad50f4ac5647cd1935f2e",
+    "source_base_commit": "e182b410",
+    "stage_receipts": {
+      "stage1_kernels_latency": "c5add9e13846b571bdfd9dec78e7df8ed1948f4dd858b0f6196294d6844d8e1b",
+      "stage2_commit_sync": "0e6f0fe1c2e79028286068778ce23eb56278d4c72ef1327fe1997e96cb61756c",
+      "stage3_full_verify": "90fda249739acf62e250ebcb4f22a74a3c43a297742c10914e12107ded2d3758"
+    },
+    "verdict": "NO-GO"
+  },
+  "privacy": {
+    "passed": true,
+    "private_dirs": {},
+    "private_dirs_not_0700": {},
+    "public_raw_text_findings": []
+  },
+  "source_sha256": {
+    "experiments/gate1_8_analysis.py": "48184ab24a029e9e0a5aa8df271cce4638feb3840c7062f0fbf8d67bb9b0e8ef",
+    "experiments/gate1_8_dg_runner.py": "c0614e822f9c3392509260478473a2561e5c1c53be09abd58ed08a5c60f8ff19",
+    "experiments/gate1_8_freeze.py": "6a072368e6c1f03297772445e869ab5f7b19679c776dea9a9cd8c8a4ff6f6f5c",
+    "experiments/gate1_8_kernels.py": "9b4c021fa2b19d8cefb693c5bd72429523a1d3c5b325bfee355b062a8a9aa808",
+    "experiments/gate1_8_latency.py": "36ee60d2eba95c6a1cb32a2fe2b6bc945eb117064371380b7079948395884d75",
+    "experiments/gate1_8_llada_runner.py": "b76ce33dac74d82df24c037ab80841756c1f5666bb3706af6b2707df72dcf84e",
+    "experiments/gate1_8_policy.py": "cb3e4ae7556c8686c25d401d3942207e33a225c1b8d61b1b3ec843a87dd7dc54",
+    "experiments/gate1_8_receipts.py": "a064d3345f18860eeb3f67f4041eaf225bd15e2cc6557dbd23f9774008382f78",
+    "experiments/gate1_8_release.py": "5a72665223c65ccf249238ea7f167a071bd9e431c3fedc42114ae24878e3ccdf",
+    "experiments/gate1_8_report.py": "c51836ce45a4801e51b1fe84ecc5e709f7e0d42514ef4820c5d256104f9faa97",
+    "experiments/gate1_8_tune.py": "fbeeea1fba72b142a5b45a688a2030a4a89695a91819d2ee29a26926a545e8e3",
+    "experiments/gate1_8_verdict.py": "6949b6de30ed315325a65e130788e0da7cef313b48a9c5d438c056e99512c892",
+    "tests/test_gate1_8_kernels.py": "b0c7ed3114b9ef15d61558fa8fd4e241cc2a391654db5a5a18d88b50492756c1",
+    "tests/test_gate1_8_policy.py": "3120b4eaeb3c983c2d4bfe3245822b680a3ab75359836def61bed7b96ce80eea",
+    "tests/test_gate1_8_verdict.py": "00514cb54d100dff8fa4ace52f3be3adbd3508bd7312f9199ed764f421f9df63"
+  },
+  "stage": "results/gate1_8_commit_sync_fast_20261205/final_report/attempt001",
+  "utc": "2026-12-06T02:55:38.202557+00:00"
+}

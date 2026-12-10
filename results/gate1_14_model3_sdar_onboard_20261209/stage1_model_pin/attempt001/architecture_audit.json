@@ -1,0 +1,127 @@
+{
+  "all_config_checks_ok": true,
+  "architectures": [
+    "SDARForCausalLM"
+  ],
+  "config_checks": {
+    "head_dim": {
+      "expected": 128,
+      "found": 128,
+      "ok": true
+    },
+    "hidden_act": {
+      "expected": "silu",
+      "found": "silu",
+      "ok": true
+    },
+    "hidden_size": {
+      "expected": 4096,
+      "found": 4096,
+      "ok": true
+    },
+    "intermediate_size": {
+      "expected": 12288,
+      "found": 12288,
+      "ok": true
+    },
+    "max_position_embeddings": {
+      "expected": 32768,
+      "found": 32768,
+      "ok": true
+    },
+    "num_attention_heads": {
+      "expected": 32,
+      "found": 32,
+      "ok": true
+    },
+    "num_hidden_layers": {
+      "expected": 36,
+      "found": 36,
+      "ok": true
+    },
+    "num_key_value_heads": {
+      "expected": 8,
+      "found": 8,
+      "ok": true
+    },
+    "rms_norm_eps": {
+      "expected": 1e-06,
+      "found": 1e-06,
+      "ok": true
+    },
+    "rope_scaling": {
+      "expected": null,
+      "found": null,
+      "ok": true
+    },
+    "rope_theta": {
+      "expected": 1000000,
+      "found": 1000000,
+      "ok": true
+    },
+    "tie_word_embeddings": {
+      "expected": false,
+      "found": false,
+      "ok": true
+    },
+    "vocab_size": {
+      "expected": 151936,
+      "found": 151936,
+      "ok": true
+    }
+  },
+  "generation_config": {
+    "do_sample": true,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "pad_token_id": 151643,
+    "temperature": 0.6,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "kernel_geometry": {
+    "canvas_rows": 32,
+    "gqa_group": 4,
+    "head_dim": 128,
+    "kv_heads": 8,
+    "q_heads": 32,
+    "same_as_llada22_mini_kernel_geometry": true,
+    "triton_kernel_rewrite": false
+  },
+  "model": "JetLM/SDAR-8B-Chat-b32",
+  "modeling": {
+    "config_attn_implementation": "flex_attention",
+    "decode_branch": "flash_attn_func(causal=False) when the mask is all True (canvas sees prefix + itself)",
+    "flex_attention_imported": true,
+    "mlp": "SwiGLU gate/up/down",
+    "prefill_branch": "F.scaled_dot_product_attention(attn_mask=block-causal bool, enable_gqa=True)",
+    "q_norm_k_norm": true,
+    "rmsnorm_impl": "flash_attn.ops.triton.layer_norm.rms_norm_fn",
+    "rope": "full head_dim rotate_half",
+    "sdpa_supported": true,
+    "store_kv_protocol": "past_key_value.update when store_kv else concatenate cached K/V without storing"
+  },
+  "parity_plan": "Official HF forward (attn_implementation='sdpa', bf16) vs the Gate 1.14 engine and the standalone E2E engine: cosine >= 0.999 and argmax >= 0.99 (Stage 4).",
+  "readme": {
+    "example_block_length_4": true,
+    "greedy_decoding": true,
+    "statement": "README: SDAR inference hyperparameters 'block_length = 4, denoising_steps = 4, greedy decoding' for the SDAR-vs-Qwen table; the b32 checkpoint is trained for block length 32."
+  },
+  "special_tokens": {
+    "add_bos_token": false,
+    "bos_token_id": 151643,
+    "endoftext_id": 151643,
+    "eos_token_id": 151643,
+    "generation_eos_token_ids": [
+      151645,
+      151643
+    ],
+    "im_end_id": 151645,
+    "mask_ok": true,
+    "mask_token_id": 151669,
+    "tokenizer_eos": "<|endoftext|>",
+    "tokenizer_mask_token_field": "<|MASK|>"
+  }
+}

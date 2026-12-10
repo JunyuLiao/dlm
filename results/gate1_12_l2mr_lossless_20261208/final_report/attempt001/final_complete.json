@@ -1,0 +1,70 @@
+{
+ "criteria": {
+  "1_unified_clean_kernels_discovery": true,
+  "2_lossless_headline_accuracy": false,
+  "3_extreme_sparsity": false,
+  "4_attention_vs_dense_and_em2b": false,
+  "5_batched_e2e": false
+ },
+ "decision": "D-043",
+ "files": {
+  "batched_serving_probe.csv": "ef48b0fca68a8baa7866bf9d1e7d4fa1edac4a797514493692692bb34cf7cfca",
+  "exploration_log.md": "31b15e6aee4ccb942298a5a52f5bdcc5c3aab2cdd8b9cb1d9aa42be11d8fc4d1",
+  "go_no_go.json": "ad756db4218aeda3056cc28154046f4fac57286d60ccd3193bbc7fa67d4a2618",
+  "gpu_release_verification.json": "2d76a9d4820df016615b3e3641c6e95cdb3e6224ce355f26be64378cf7fb0215",
+  "hygiene.json": "29d35b980a5dcb0ea7ebac8558116f9e22fd2b8626661a163026c4b77e0c904b",
+  "paired_comparisons.json": "bd74f4ffcbc15340cab5c256a72f34ed686b5a8ea1debc696f293f576137f505",
+  "privacy_scan.json": "8ba488c102e0de7ad2d36f602ac86a0288eabd768abd2d28b397aa2ba1c070b4",
+  "real_mask_latency_pareto.csv": "ab06eae5bc5157619a5f367a8dfc223988717df196b433c6b3388796caab89ad",
+  "receipt.json": "aaa5043c355f34fd8ce0b27acac7591b3934cadc911956c0badfa3a446ea336e",
+  "report_plan.json": "5bdeb6acd2911d35f6ecf6dcca6a3c90c5c38ac780db3bc02d976e0205053a09",
+  "sota_table.csv": "6b41930a4957a943f63aba9f4143c6b6ac9e07bfb79fea29e32f9de8b546c5d7",
+  "stage3_matrix.csv": "79bcbf38f81241c51ace1728193cbb506e3a4f5c49b9f7f7b1e30e8caf5b7e31",
+  "summary.md": "128788f16b7d0bc50c1de0b3e288f230e9e971e51c3c68c2f98e9a07dc8e4220"
+ },
+ "frozen_spec_sha256": "d8ff4453a17c8a8785584f34631e208f5b4b10a069946ce62863c5d02eef16e1",
+ "frozen_winner_spec_sha256": "bb5fbf4b5709f0e1e6ba031a06f8efa12b2c3d1b0cdadb6e432109d49a0a77e3",
+ "g111_kernel_sha256": "e4fdf1e8e2c10324f4066791a68ccf9e01fb495ac0ff12f1ff768e30b5f2e668",
+ "gate": "1.12",
+ "gate2_reserves": "sealed (untouched)",
+ "gpu_hours": 4.43083101,
+ "hygiene_passed": true,
+ "privacy_reviewed_passed": true,
+ "queue": {
+  "done": 38,
+  "failed": [
+   "024_s0_capture_dg_humaneval.sh"
+  ],
+  "pending": 0,
+  "running": 0,
+  "stop": "graceful queue/STOP"
+ },
+ "release_state": {
+  "compute_clients": 0,
+  "compute_mode": "Default",
+  "ecc": {
+   "corrected_aggregate": 0,
+   "corrected_volatile": 0,
+   "uncorrected_aggregate": 0,
+   "uncorrected_volatile": 0
+  },
+  "memory_mib": 0
+ },
+ "release_verified": true,
+ "released_utc": "2026-12-08T13:28:04.242123+00:00",
+ "screen_plan_sha256": "d7f6404d8cf165da180934d5dd6ac4fab137ef4c212bc45742a482fca57f24fa",
+ "stage0_decision_sha256": "6be0aca8b52236271e388063f25e97b182c77283f04868d4d92880a77ebb2c08",
+ "stage2_route": "best_complete_no_arm_meets_all_bars",
+ "stage_receipts_sha256": {
+  "stage0_forensic": "9fd690568579400dec71f7c970b3f85ff9a083b858b9e83c1ebd02908bb89c7d",
+  "stage1_kernels": "1dde7b88dfcaffa65b1d21cab761ae81f20ea42607d2db6d5c0340c3d0df42c1",
+  "stage2_screen": "88d9f18a5d8dcdd6b1d4881778146bbc5a3171961e7ca67c35dbe0d0b3270e1f",
+  "stage3_full_verify": "646d9f3908baddefcd350631de074e289c6c8e087db86b2103c7e9b4993b2c15",
+  "stage4_latency_e2e": "9c998144c16086cc16e66603c462e8d2d2c5089ac3f4339c1d37b6ae367a87c0"
+ },
+ "status": "complete",
+ "third_model": "not touched",
+ "utc": "2026-12-08T13:30:20.887933+00:00",
+ "verdict": "NO-GO",
+ "winner": "l2x:2:dm=lse"
+}

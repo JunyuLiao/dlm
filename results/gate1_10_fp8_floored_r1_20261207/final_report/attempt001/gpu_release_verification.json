@@ -1,0 +1,35 @@
+{
+  "attempt001_incident": {
+    "action": "released attempt001 through gpu_reservation.py release (released.json, compute mode restored DEFAULT, 0 MiB), acquired attempt002 at 00:51:31Z; GPU-hour accounting continues from attempt001's start; no further hard kills of GPU clients",
+    "cause": "abrupt SIGKILL of an MPS client during a Triton compile/benchmark sweep; not attributed to a kernel fault (no illegal-address report in the client; server log: 'remote procedural call ... failed, assuming client exit' immediately before the teardown)",
+    "event": "MPS fatal-error teardown at 00:49:47.089Z, 0.3 s after a development client (PID 1992260, FP8 discovery config sweep) was hard-killed by the agent tool's task stop at 00:49:46.779Z; the server marked the reservation keeper (PID 1986103) with a sticky error and refused new clients (status 807).",
+    "gpu_hours_attempt001": 0.3342,
+    "lease": "results/gate1_10_fp8_floored_r1_20261207/reservation/attempt001",
+    "released_utc": "2026-12-07T00:50:54.190856+00:00",
+    "started_utc": "2026-12-07T00:30:51.070878+00:00"
+  },
+  "compute_clients": [],
+  "compute_mode": "Default",
+  "ecc": {
+    "corrected_aggregate": 0,
+    "corrected_volatile": 0,
+    "uncorrected_aggregate": 0,
+    "uncorrected_volatile": 0
+  },
+  "first_lease_started_utc": "2026-12-07T00:30:51.070878+00:00",
+  "gpu_hours": 4.378379264722223,
+  "gpu_hours_attempt002": 4.03371839,
+  "gpu_hours_basis": "attempt001 lease start -> attempt002 release (both leases, gap included)",
+  "gpu_uuid": "GPU-1ef41b0c-39fa-fea6-ec30-392d06c5e0ee",
+  "hard_cap_hours": 5.5,
+  "hard_cap_met": true,
+  "lease_sha256": "5e12a58a43e40fbab0b62b6536ee26d978eee3ebf230c79025d20a9c53b30804",
+  "lease_started_utc": "2026-12-07T00:51:31.850027+00:00",
+  "memory_mib": 0,
+  "released_sha256": "1f14adb6e61a4c8d40b909c3938d440bab89adfda0e54dbe97a58dddfcbd0b56",
+  "released_utc": "2026-12-07T04:53:33.236231+00:00",
+  "restored_compute_mode": "DEFAULT",
+  "status": "verified",
+  "verified_utc": "2026-12-07T04:53:34.244710+00:00",
+  "worker_cutoff_hours": 5.0
+}

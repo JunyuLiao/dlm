@@ -1,0 +1,72 @@
+{
+  "llada_discovery": [
+    {
+      "fast": true,
+      "max_tiles": 181,
+      "precise_best_us": 8.09599980711937,
+      "stage1_default_us": 14.035199582576752,
+      "stages": 3,
+      "tpi": 1,
+      "tpp": 1,
+      "tuned_state": "4k",
+      "tuned_us": 7.574400305747986,
+      "tuned_work": 62,
+      "warps": 8
+    },
+    {
+      "fast": true,
+      "max_tiles": 1040,
+      "precise_best_us": 34.50559973716736,
+      "stage1_default_us": 38.12800049781799,
+      "stages": 2,
+      "tpi": 1,
+      "tpp": 4,
+      "tuned_state": "32k",
+      "tuned_us": 28.84800136089325,
+      "tuned_work": 529,
+      "warps": 4
+    },
+    {
+      "fast": true,
+      "max_tiles": 2944,
+      "precise_best_us": 117.5711989402771,
+      "stage1_default_us": 120.7103967666626,
+      "stages": 2,
+      "tpi": 1,
+      "tpp": 16,
+      "tuned_state": "128k",
+      "tuned_us": 96.78400158882141,
+      "tuned_work": 2048,
+      "warps": 4
+    },
+    {
+      "fast": true,
+      "max_tiles": 5888,
+      "precise_best_us": 225.27999877929688,
+      "stage1_default_us": 240.31360149383545,
+      "stages": 3,
+      "tpi": 1,
+      "tpp": 16,
+      "tuned_state": "32k_b8",
+      "tuned_us": 186.60160303115845,
+      "tuned_work": 4232,
+      "warps": 8
+    },
+    {
+      "fast": true,
+      "max_tiles": 1099511627776,
+      "precise_best_us": 443.6511993408203,
+      "stage1_default_us": 468.56961250305176,
+      "stages": 2,
+      "tpi": 1,
+      "tpp": 16,
+      "tuned_state": "128k_b4",
+      "tuned_us": 364.1887903213501,
+      "tuned_work": 8192,
+      "warps": 4
+    }
+  ],
+  "rule": "fastest tuned (tpp, warps, stages) of one discovery kernel (exp2 or precise, global) per work bucket; work = batch x tiles; bucket bounds = geometric midpoints between tuned work sizes",
+  "source": "results/gate1_8_commit_sync_fast_20261205/stage1_kernels_latency/attempt001/tune_attempt002/tune.json",
+  "source_sha256": "878dd5811b15283337ee534c0f95782ab75dfffaef3dd5726559c98e22552494"
+}

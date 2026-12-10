@@ -1,0 +1,59 @@
+{
+ "gate": "1.11",
+ "study": "results/gate1_11_finalize_fp8_allrow_20261207",
+ "completed_utc": "2026-12-07T13:43:59Z",
+ "verdict": "NO-GO",
+ "criteria_passed": {
+  "1_allrow_fp8_ge_1.4x_exact_and_0_recompiles": true,
+  "2_strictly_faster_than_dense_and_em2b": true,
+  "3_accuracy_nc_skip": false,
+  "3_same_discovery_sub_em": false,
+  "4_e2e_beats_dense_and_em2b_8x64k_4x128k": true
+ },
+ "frozen_arms": {
+  "llada": "f1:2:fl=q:bos=1:disc=afp8:dm=amax",
+  "diffusiongemma": "f1:2:fl=q:bos=1:disc=afp8:dm=amax"
+ },
+ "gpu": {
+  "uuid": "GPU-1ef41b0c-39fa-fea6-ec30-392d06c5e0ee",
+  "gpu_hours": 4.1859957577777775,
+  "release_status": "verified",
+  "compute_mode": "Default",
+  "memory_mib": 0,
+  "compute_clients": [],
+  "ecc": {
+   "corrected_aggregate": 0,
+   "corrected_volatile": 0,
+   "uncorrected_aggregate": 0,
+   "uncorrected_volatile": 0
+  },
+  "released_utc": "2026-12-07T13:38:55.135154+00:00",
+  "hard_cap_met": true
+ },
+ "gate2_reserves_opened": false,
+ "third_model_used": false,
+ "source_base": "e182b410",
+ "sha256": {
+  "final_report/attempt001/go_no_go.json": "d076adf82fda525f521c34073fc63a19ae50e404f81bc55cf38a8c9a52d1ce06",
+  "final_report/attempt001/summary.md": "71ec379ee9bcdf5771e0e8834c5788cdac31f10f633b3ba3bf8b2272ab5e833c",
+  "final_report/attempt001/exploration_log.md": "eb085e2e00da07d3c575c9f5f323cb4b219606824587453cec9a122dc363300a",
+  "final_report/attempt001/stage3_matrix.csv": "5f6509c81ec8733883f14a511daa788cc1ae7bb579f3b6cec84a0d1ca8238312",
+  "final_report/attempt001/paired_comparisons.json": "d01bb767f5e9dc7a57c9aa073966237fdbbaa4f5739fa3c158887ccf912b3182",
+  "final_report/attempt001/sota_table.csv": "575a40d8e904395663a42ffa23cbcb3f6bc1c3b28a0168ff2033b438d2fbb460",
+  "final_report/attempt001/real_mask_latency_pareto.csv": "8ccb46c764ebee19b3354c2400fc70e5bd781e0cc6170694aedc56b6eeda26cc",
+  "final_report/attempt001/batched_serving_probe.csv": "5564b6759b4722479d147a44bc772f5c5838e5dc47ad6188119eacf8587331ae",
+  "final_report/attempt001/gpu_release_verification.json": "17b03458caa50112d0001d527b7466dd492ce69100c5fc8eca55ab5d6bb7b709",
+  "stage3_full_verify/attempt001/frozen_winner_spec.json": "74c6b5368d0ec66702c81669ddde916aa5847a66a6bb0f19765088bc28a1c2c8",
+  "stage3_full_verify/attempt001/report_plan.json": "f4e1d0c8931ba79493880b96271bc819bfc9ed094663cbbca343467151425740",
+  "stage2_f1_vs_fm/attempt001/freeze_rule_preregistration.json": "a90d5fee9a036f75e7b2e4804ebb1c41100907c8b81fc89ea85aa5c73b093772",
+  "stage2_f1_vs_fm/attempt001/freeze_rule_addendum001.json": "eb9458b523e9bbf971271a0ef274c0a7aff67568ca317085af2cbde2607078d3",
+  "stage2_f1_vs_fm/attempt001/freeze_decision_step1.json": "d052792bca6a93002dbb5cad1f8f2758aaa2432103ff05f52df0f45acf00cb1a",
+  "stage2_f1_vs_fm/attempt001/freeze_decision_step2.json": "c6a40ba0c0852f3c59c4bde740d5c84dc5f5517a9da825da7a1d0069698a8502",
+  "queue/receipt.json": "c0a99592d1f735ea75b7af846cb342a66dab24780cf0ad36cbbe9de5e1177187",
+  "reservation/receipt.json": "0ca30ac83c6c955156a8fc49197fee29ed8adeff4a4393c73fdac27a80141958",
+  "stage1_allrow_fp8/attempt001/receipt.json": "68b9efc938e6987987da6199c0260eab9cb66b96d7578ca0f8b6dda91f956a48",
+  "stage2_f1_vs_fm/attempt001/receipt.json": "19dc9c134d12086a4f2fc2665b71f43f3729b8705d849156c4dbd897a57998b4",
+  "stage3_5_e2e_verify/attempt001/receipt.json": "43158287f88682d9365e0ee72c9239b2002fa4955a75b073a254f82581b11dba",
+  "stage3_full_verify/attempt001/receipt.json": "795e99a16df26e98789c3b54010de016ae2a2df769f02a13d04ad482d8b7a3ce"
+ }
+}

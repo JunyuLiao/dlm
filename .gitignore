@@ -27,3 +27,37 @@ output_models/
 
 # Downloaded ALLaVA-4V (HF) + full-download logs (see fast_dvlm/data/download_example_dataset.sh)
 fast_dvlm/data/ALLaVA-4V/
+
+# Runtime-generated FA4 local kernel source copy
+scripts/_fa4_local_fix/
+
+# Research inputs, raw generations, caches, model weights, and tensor snapshots stay local
+results/**/private/
+results/**/private_cache/
+results/**/cache/
+results/**/*.private.jsonl
+results/**/*.pt
+results/**/*.npy
+results/**/*.npz
+results/**/*.pid
+results/**/*.log
+results/**/*.lock
+
+# Local scratch, checkouts, and private workflow/documentation directories
+/a.out
+/test_write
+/worktrees/
+/reference/
+AGENTS.md
+CLAUDE.md
+HANDOFF.md
+Global_Supervisor/
+group_meeting_slides/
+paper_report/
+oss_contributions/
+docs/handoff_archive/
+MAIN_SESSION_*.md
+.agents/
+.codex/
+results/**/*HANDOFF*.md
+results/**/*handoff*.json
